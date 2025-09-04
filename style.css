@@ -1,0 +1,125 @@
+*{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 11px;
+}
+body{
+    background-color: rgb(38, 38, 45);
+}
+img#pp{
+    border: 2px solid gray;
+    margin-left: 30px;
+    margin-right: 3px;
+    margin-top: 20px;
+    width: 50px;
+    height: 50PX;
+    border-radius: 50%;
+}
+div{
+     display: flex;         
+     align-items: center; 
+}
+p{
+    margin-top: 30px;
+    padding-left: 3px;
+}
+div.top{
+    margin-left: 650px;
+}
+div.top p{
+    margin: 30px;
+    color: rgb(180, 180, 180)
+}
+#aa{
+    color: rgb(198, 197, 197);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 20px;
+    margin-top: 60px;
+}
+#gab{
+    margin-top: 35px;
+    margin-left: 20px;
+    color: rgb(208, 208, 208)
+}
+#aa{
+    margin-left: 30px;
+    margin-top: 150px;
+    font-size: 20px;
+    color:rgb(168, 169, 169);
+}
+.ab{
+    margin-bottom: 1px;
+    margin-left: 30px;
+    font-size: 50px;
+    color:rgb(168, 169, 169);
+}
+div.pp p{'
+    margin-bottom: 1px;
+    margin-left: 30px;
+    font-size: 50px;
+    color:rgb(168, 169, 169);
+    margin-top: 1px;
+}
+.box{
+  position: relative;
+  top: -187px;
+  width: 500px;
+  height: 450px;
+  box-shadow: 0 0 15px rgb(255, 249, 186);
+  border: 3px solid black;
+  margin-left: 975px;
+}
+.box1{
+  width: 500px;
+  height: 450px;
+  box-shadow: 0 0 15px rgb(228, 105, 146);
+  border: 3px solid black;
+}
+img.pic{
+    position: relative;
+    top: -1010px;
+    width: 500px;
+    height: 600px;
+    margin-left: 978px;
+    margin-top: -1000px;
+}
+.box1{
+    position: relative;
+    top: -84px;
+    width: 462px;
+    height: 400px;
+    margin-left: 20px;
+}
+
+img.school{
+    position: relative;
+    top: -1203px;
+    width: 500px;
+    height: 700px;
+    margin-left: 21px;
+}
+#2nd{ 
+    margin-left: 978px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color:rgb(198, 197, 197); 
+    line-height: 30px;
+}
+img.isat{
+    position: relative;
+    top: -700px;
+     margin-left: 505px;
+}
+.box2{ 
+    width: 100px;
+    height: 100px;
+    box-shadow: 0 0 15px rgb(108, 221, 236);
+    border: 3px solid rgb(0, 0, 0)
+}
+.box2{
+    position: relative;
+    width: 462px;
+    height: 400px;
+    top: 14px;
+    margin-left: 1000px; 
+}
